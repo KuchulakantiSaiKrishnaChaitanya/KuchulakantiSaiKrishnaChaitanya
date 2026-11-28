@@ -1,16 +1,26 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img alt="Sai Krishna Chaitanya — software development profile" src="./dark.svg" width="100%">
+</picture>
 
-<!--
-**KuchulakantiSaiKrishnaChaitanya/KuchulakantiSaiKrishnaChaitanya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About
 
-Here are some ideas to get you started:
+My repositories explore software development, Java, Python, Kubernetes and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected repositories
+
+| Project | Description |
+| --- | --- |
+| [kubernetes](https://github.com/KuchulakantiSaiKrishnaChaitanya/kubernetes) | Kubernetes repository with Dockerfile configurations |
+| [jobs](https://github.com/KuchulakantiSaiKrishnaChaitanya/jobs) | Java project |
+| [ai-agent](https://github.com/KuchulakantiSaiKrishnaChaitanya/ai-agent) | Python automation that adds two even digits every ten minutes |
+| [student-crud](https://github.com/KuchulakantiSaiKrishnaChaitanya/student-crud) | Java student management system (fork) |
+
+## Technologies
+
+Java · Python · Dockerfile · Kubernetes
+
+## Connect
+
+[GitHub](https://github.com/KuchulakantiSaiKrishnaChaitanya)
